@@ -1,0 +1,1684 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+      <!-- <link rel="stylesheet" href="steyle.css" /> -->
+       <style>
+         /* Umumiy sahifa */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f3f4f7, #e8ecf0);
+  color: #333;
+}
+
+/* Markaziy konteyner */
+.wrapper {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  border: none;
+  border-radius: 15px;
+}
+
+/* Bosh sarlavha */
+.ota#bosh {
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+  color: #2c3e50;
+}
+
+/* Tavsif blok */
+.bola .sportforma {
+  font-size: 20px;
+  font-weight: 600;
+  background: #ecf0f1;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin: 0 0 20px;
+}
+
+/* Havolalar konteyneri */
+.bola1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Har bir havola */
+.sport {
+  display: inline-block;
+  background: #3498db;
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+  transition: all 0.3s ease;
+}
+
+.sport:hover {
+  background: #2980b9;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(41, 128, 185, 0.4);
+}
+
+/* Span yozuvi */
+.span {
+  font-weight: bold;
+  text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.3);
+}
+
+/* Rasm ketma-ketligi */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* Har bir rasm bloki */
+.image-item {
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.image-item:hover {
+  transform: scale(1.03);
+}
+
+/* Rasmlar */
+.image-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border: none;
+}
+
+       </style>
+   </head>
+   <body>
+      <div class="wrapper">
+         <div class="ota" id="bosh">My sport shopping</div>
+         <div class="ota2">
+            <div class="bola">
+               <p class="sportforma">Sport formalari va buyumlari</p>
+            </div>
+            <div class="bola1">
+               <a href="#forma" class="sport"
+                  ><span class="span">Sport formalari</span></a
+               >
+               <br />
+               <a href="#oyoqkiyim" class="sport"
+                  ><span class="span">Oyoq kiyimlari</span></a
+               >
+               <br />
+               <a href="#kerakli" class="sport"
+                  ><span class="span">Sport jihozlari</span></a
+               >
+               <a href="#box" class="sport"
+                  ><span class="span"> Qolqop va bosh kiyimlar </span></a
+               >
+            </div>
+         </div>
+
+         <div class="ota_block">
+            <section id="forma" class="bola_block">
+               <div class="sarlavha">
+                  <span class="bosh_sarlavha">Sport formalari</span>
+               </div>
+               <div class="fon">
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma2.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma3.jpg" class="font" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot1.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma4.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot2.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma5.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot3.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma6.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot4.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma7.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot5.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma8.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot6.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma9.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot7.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma10.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot8.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma11.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot9.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma12.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot10.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma13.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot11.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma14.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot12.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma15.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot13.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma16.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot14.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma17.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot15.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma18.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot16.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma19.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot17.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma20.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot18.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma21.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot19.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma22.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot20.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma23.jpeg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot21.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma24.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot22.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma25.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot23.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma26.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot24.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/formayol.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot25.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="./forma/forma1.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="malumot26.html" class="malumot"
+                              >forma haqida</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+               </div>
+            </section>
+            <hr />
+            <section id="oyoqkiyim" class="bola_block1">
+               <div class="sarlavha">
+                  <span class="bosh_sarlavha">Oyoq kiyimlari</span>
+               </div>
+               <div class="fon">
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq1.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about1.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq2.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about2.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq3.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about3.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq4.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about4.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq5.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about5.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq6.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about6.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq7.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about7.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq8.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about8.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq9.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about9.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq10.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about10.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/20.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about11.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq12.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about12.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq13.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about13.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq14.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about14.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq15.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about15.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq16.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about16.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq17.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about17.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq18.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about18.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq19.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about19.html" class="malumot"
+                              >Oyoq kiyimlari malumoti
+                           </a>
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq20.1.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about20.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq21.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about21.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq22.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about22.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq23.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about23.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq24.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about24.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq25.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about25.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq26.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about26.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="oyoqkiyim/oyoq27.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="about27.html" class="malumot"
+                              >Oyoq kiyimlari malumoti</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <hr />
+            <section class="bola_block2" id="kerakli">
+               <div class="sarlavha">
+                  <span class="bosh_sarlavha">Sport jihozlari</span>
+               </div>
+               <div class="fon">
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt1.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz2.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt2.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz3.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt3.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz4.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt4.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz5.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt5.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz6.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt6.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz7.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt7.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz8.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt8.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz9.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt9.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz10.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt10.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz11.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt11.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz12.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt12.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz13.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt13.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/14.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt14.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz15.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt15.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz16.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt16.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz17.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt17.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz18.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt18.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz19.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt19.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz20.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt20.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz21.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt21.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz22.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt22.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz23.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt23.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz24.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt24.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz25.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt25.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz26.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt26.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="jihoz/jihoz27.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="aboutt27.html" class="malumot"
+                              >jihoz haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <hr />
+            <section class="bola_block3" id="box">
+               <div class="sarlavha">
+                  <span class="bosh_sarlavha">Qolqop va bosh kiyimlari</span>
+               </div>
+               <div class="fon">
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida1.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop2.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida2.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop3.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida3.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop4.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida4.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop5.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida5.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop6.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida6.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop7.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida7.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop8.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida8.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop9.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida9.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop10.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida10.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop11.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida11.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop12.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida12.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop13.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida13.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop14.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida14.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop15.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida15.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop16.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida16.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop17.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida17.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop18.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida18.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop19.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida19.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop20.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida20.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop21.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida21.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop22.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida22.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop23.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida23.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop24.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida24.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+                  <br />
+                  <div class="rasm_joy">
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop25.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida25.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop26.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida26.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                     <div class="bacground">
+                        <div class="child">
+                           <img src="qolqop/qolqop27.jpg" alt="" />
+                        </div>
+                        <div class="child2">
+                           <a href="#bosh" class="bolim">bosh bolim</a>
+                        </div>
+                        <div class="child3">
+                           <a href="haqida27.html" class="malumot"
+                              >Bu haqida malumot</a
+                           >
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+         </div>
+      </div>
+   </body>
+</html>
